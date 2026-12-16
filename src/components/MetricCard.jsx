@@ -1,0 +1,1 @@
+export default function MetricCard({label,value,detail}){return <div className="rounded-2xl border border-slate-800 bg-slate-900/70 p-5"><div className="text-xs uppercase tracking-wider text-slate-500">{label}</div><div className="text-3xl font-semibold text-slate-100 mt-2">{value}</div><div className="text-xs text-slate-400 mt-2">{detail}</div></div>}
